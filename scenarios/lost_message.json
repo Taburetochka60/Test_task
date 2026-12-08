@@ -1,0 +1,5 @@
+{
+  "base": "demo.json",
+  "id": "lost_message",
+  "faults": {"deliver:Agent A->Agent B": {"fail_first": 1, "kind": "message_lost"}}
+}

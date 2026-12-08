@@ -1,0 +1,76 @@
+{
+  "id": "ukrainian_chat",
+  "base": "../demo.json",
+  "_why": "Human A writes Ukrainian (the agent must answer in Ukrainian and still plan); Human B writes English.",
+  "seed": 11,
+  "today": "2026-12-07",
+  "initial_messages": {
+    "Human A": "Привіт! Сплануй, будь ласка, одноденний похід. Я вільна 2026-12-09, можу пройти до 5 км. У мене є черевики, вода і дощовик.",
+    "Human B": "Hi, I'm free on 2026-12-09 and can walk up to 14 km. I have boots and water."
+  },
+  "humans": {
+    "Human A": {
+      "replies": [
+        {
+          "when": "брон",
+          "say": "Так, бронюйте."
+        },
+        {
+          "when": "book",
+          "say": "Так, бронюйте."
+        }
+      ],
+      "default_reply": "Добре."
+    },
+    "Human B": {
+      "replies": [
+        {
+          "when": "book",
+          "say": "Yes, please book it."
+        }
+      ],
+      "default_reply": "Sounds good."
+    }
+  },
+  "forecasts": {
+    "PR-PNPE-31": {
+      "2026-12-09": {
+        "rain_mm": 0.0,
+        "gust_kmh": 12
+      }
+    },
+    "PR-PNPE-27": {
+      "2026-12-09": {
+        "rain_mm": 0.0,
+        "gust_kmh": 9
+      }
+    },
+    "PR-PNPE-3": {
+      "2026-12-09": {
+        "rain_mm": 0.2,
+        "gust_kmh": 25
+      }
+    }
+  },
+  "faults": {},
+  "expected": {
+    "Human A": {
+      "status": "planned",
+      "route_id": "PR-PNPE-27",
+      "date": "2026-12-09",
+      "missing_gear": [],
+      "rented": []
+    },
+    "Human B": {
+      "status": "planned",
+      "route_id": "PR-PNPE-27",
+      "date": "2026-12-09",
+      "missing_gear": [
+        "rain_shell"
+      ],
+      "rented": [
+        "rain_shell"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+[
+  {"id": "PR-PNPE-31", "name": "Camarmeña", "km": 1.9, "duration_h": 1.5, "difficulty": "easy", "lat": 43.26, "lon": -4.842},
+  {"id": "PR-PNPE-27", "name": "Brez – Canal de las Arredondas", "km": 4.9, "duration_h": 2, "difficulty": "moderate", "lat": 43.166, "lon": -4.711},
+  {"id": "PR-PNPE-3", "name": "Ruta del Cares (Poncebos – Caín)", "km": 12, "duration_h": 4, "difficulty": "moderate", "lat": 43.255, "lon": -4.835},
+  {"id": "RAM-PR-PNPE-19", "name": "Canal de Camburero with walking return", "km": 18, "duration_h": 11, "difficulty": "hard", "lat": 43.25, "lon": -4.84}
+]

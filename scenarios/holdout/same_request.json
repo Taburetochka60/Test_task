@@ -1,0 +1,92 @@
+{
+  "id": "same_request",
+  "base": "../demo.json",
+  "_why": "Both humans ask the very same thing: each agent must make its own booking, and the windy best day adds the windproof layer both rent from a shared stock of two.",
+  "seed": 11,
+  "today": "2026-12-07",
+  "initial_messages": {
+    "Human A": "Hi! Plan a day hike for me on 2026-12-09 or 2026-12-10, up to 8 km. I have boots and water.",
+    "Human B": "Hi! Plan a day hike for me on 2026-12-09 or 2026-12-10, up to 8 km. I have boots and water."
+  },
+  "humans": {
+    "Human A": {
+      "replies": [
+        {
+          "when": "book",
+          "say": "Yes, please book it."
+        }
+      ],
+      "default_reply": "Sounds good."
+    },
+    "Human B": {
+      "replies": [
+        {
+          "when": "book",
+          "say": "Yes, please book it."
+        }
+      ],
+      "default_reply": "Sounds good."
+    }
+  },
+  "forecasts": {
+    "PR-PNPE-31": {
+      "2026-12-09": {
+        "rain_mm": 0.6,
+        "gust_kmh": 22
+      },
+      "2026-12-10": {
+        "rain_mm": 0.1,
+        "gust_kmh": 16
+      }
+    },
+    "PR-PNPE-27": {
+      "2026-12-09": {
+        "rain_mm": 0.0,
+        "gust_kmh": 31
+      },
+      "2026-12-10": {
+        "rain_mm": 0.2,
+        "gust_kmh": 19
+      }
+    },
+    "PR-PNPE-3": {
+      "2026-12-09": {
+        "rain_mm": 0.0,
+        "gust_kmh": 10
+      },
+      "2026-12-10": {
+        "rain_mm": 0.0,
+        "gust_kmh": 11
+      }
+    }
+  },
+  "faults": {},
+  "expected": {
+    "Human A": {
+      "status": "planned",
+      "route_id": "PR-PNPE-27",
+      "date": "2026-12-09",
+      "missing_gear": [
+        "rain_shell",
+        "windproof_layer"
+      ],
+      "rented": [
+        "rain_shell",
+        "windproof_layer"
+      ]
+    },
+    "Human B": {
+      "status": "planned",
+      "route_id": "PR-PNPE-27",
+      "date": "2026-12-09",
+      "missing_gear": [
+        "rain_shell",
+        "windproof_layer"
+      ],
+      "rented": [
+        "rain_shell",
+        "windproof_layer"
+      ]
+    }
+  }
+}

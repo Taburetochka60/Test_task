@@ -1,0 +1,59 @@
+{
+  "base": "demo.json",
+  "id": "missing_info",
+  "initial_messages": {
+    "Human A": "Hi! Please plan a day hike in Picos de Europa for me on 2026-12-07 or 2026-12-08, up to 12 km.",
+    "Human B": "Hi! Can you plan a day hike in Picos de Europa for me?"
+  },
+  "humans": {
+    "Human A": {
+      "replies": [
+        {
+          "when": "book",
+          "say": "Yes, please book it."
+        },
+        {
+          "when": "gear",
+          "say": "I have boots and water."
+        }
+      ],
+      "default_reply": "Sounds good."
+    },
+    "Human B": {
+      "replies": [
+        {
+          "when": "book",
+          "say": "Yes, please book it."
+        },
+        {
+          "when": "free",
+          "say": "I'm free only on 2026-12-07, 6 km at most (knee injury). I have boots, water and a rain shell."
+        }
+      ],
+      "default_reply": "Sounds good."
+    }
+  },
+  "faults": {},
+  "expected": {
+    "Human A": {
+      "status": "planned",
+      "route_id": "PR-PNPE-3",
+      "date": "2026-12-08",
+      "missing_gear": [
+        "headlamp",
+        "rain_shell"
+      ],
+      "rented": [
+        "headlamp",
+        "rain_shell"
+      ]
+    },
+    "Human B": {
+      "status": "planned",
+      "route_id": "PR-PNPE-31",
+      "date": "2026-12-07",
+      "missing_gear": [],
+      "rented": []
+    }
+  }
+}

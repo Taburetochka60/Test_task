@@ -1,0 +1,11 @@
+{
+  "items": [
+    {"id": "boots", "aliases": ["boots", "черевик"]},
+    {"id": "water", "aliases": ["water", "вода", "воду"]},
+    {"id": "rain_shell", "aliases": ["rain shell", "rain jacket", "rain_shell", "дощовик"]},
+    {"id": "headlamp", "aliases": ["headlamp", "head torch", "ліхтар"]},
+    {"id": "windproof_layer", "aliases": ["windproof", "wind jacket", "вітрівк"]}
+  ],
+  "rules": {"baseline": ["boots", "water", "rain_shell"], "long_route_km": 8, "long_route": ["headlamp"], "windy_kmh": 30, "windy": ["windproof_layer"]},
+  "rental_stock": {"rain_shell": 3, "headlamp": 2, "windproof_layer": 2}
+}

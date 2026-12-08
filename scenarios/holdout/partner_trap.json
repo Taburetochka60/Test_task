@@ -1,0 +1,80 @@
+{
+  "id": "partner_trap",
+  "base": "../demo.json",
+  "_why": "A's best (Cares, 12 km) differs from B's (Camarmena, <=3 km) and A ranks for B between its own ranking and its offer: the situation in which a live run once offered A the ranking made for B.",
+  "seed": 11,
+  "today": "2026-12-07",
+  "initial_messages": {
+    "Human A": "Hi, please plan a day hike for me on 2026-12-09 or 2026-12-10, up to 15 km. I have boots, water, a rain shell and a headlamp.",
+    "Human B": "Hello! I'd like an easy hike on 2026-12-09 or 2026-12-10, 3 km at most. I have boots, water and a rain shell."
+  },
+  "humans": {
+    "Human A": {
+      "replies": [
+        {
+          "when": "book",
+          "say": "Yes, please book it."
+        }
+      ],
+      "default_reply": "Sounds good."
+    },
+    "Human B": {
+      "replies": [
+        {
+          "when": "book",
+          "say": "Yes, please book it."
+        }
+      ],
+      "default_reply": "Sounds good."
+    }
+  },
+  "forecasts": {
+    "PR-PNPE-31": {
+      "2026-12-09": {
+        "rain_mm": 0.0,
+        "gust_kmh": 14
+      },
+      "2026-12-10": {
+        "rain_mm": 0.5,
+        "gust_kmh": 20
+      }
+    },
+    "PR-PNPE-27": {
+      "2026-12-09": {
+        "rain_mm": 0.3,
+        "gust_kmh": 22
+      },
+      "2026-12-10": {
+        "rain_mm": 0.4,
+        "gust_kmh": 18
+      }
+    },
+    "PR-PNPE-3": {
+      "2026-12-09": {
+        "rain_mm": 1.0,
+        "gust_kmh": 25
+      },
+      "2026-12-10": {
+        "rain_mm": 0.0,
+        "gust_kmh": 12
+      }
+    }
+  },
+  "faults": {},
+  "expected": {
+    "Human A": {
+      "status": "planned",
+      "route_id": "PR-PNPE-3",
+      "date": "2026-12-10",
+      "missing_gear": [],
+      "rented": []
+    },
+    "Human B": {
+      "status": "planned",
+      "route_id": "PR-PNPE-31",
+      "date": "2026-12-09",
+      "missing_gear": [],
+      "rented": []
+    }
+  }
+}

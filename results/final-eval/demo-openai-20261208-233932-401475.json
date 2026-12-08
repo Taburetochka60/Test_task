@@ -1,0 +1,100 @@
+{
+  "run_id": "demo-openai-20261208-233932-401475",
+  "scenario": "demo",
+  "scenario_path": "scenarios\\demo.json",
+  "llm": "openai",
+  "model": "gpt-6-luna",
+  "seed": 7,
+  "outcome": {
+    "Human B": {
+      "status": "planned",
+      "reason": "Booked Brez – Canal de las Arredondas for 2026-12-08 and reserved the missing rain shell.",
+      "route_id": "PR-PNPE-27",
+      "date": "2026-12-08",
+      "booking_id": "BK-PR-PNPE-27-2026-12-08-B",
+      "missing_gear": [
+        "rain_shell"
+      ],
+      "rented": [
+        "rain_shell"
+      ]
+    },
+    "Human A": {
+      "status": "planned",
+      "reason": "Booked Ruta del Cares on 2026-12-08 and reserved the missing headlamp.",
+      "route_id": "PR-PNPE-3",
+      "date": "2026-12-08",
+      "booking_id": "BK-PR-PNPE-3-2026-12-08-A",
+      "missing_gear": [
+        "headlamp"
+      ],
+      "rented": [
+        "headlamp"
+      ]
+    }
+  },
+  "expected": {
+    "Human A": {
+      "status": "planned",
+      "route_id": "PR-PNPE-3",
+      "date": "2026-12-08",
+      "missing_gear": [
+        "headlamp"
+      ],
+      "rented": [
+        "headlamp"
+      ]
+    },
+    "Human B": {
+      "status": "planned",
+      "route_id": "PR-PNPE-27",
+      "date": "2026-12-08",
+      "missing_gear": [
+        "rain_shell"
+      ],
+      "rented": [
+        "rain_shell"
+      ]
+    }
+  },
+  "metrics": {
+    "outcome_match": true,
+    "unsupported_claims": [],
+    "ticks": 7,
+    "wall_time_s": 45.83,
+    "messages": {
+      "agent_to_agent": 6,
+      "agent_human": 8
+    },
+    "agent_questions": 3,
+    "tool_calls": 32,
+    "tool_attempts": 34,
+    "tool_retries": 2,
+    "tool_errors": 0,
+    "faults_injected": 2,
+    "guards_triggered": 0,
+    "denied_messages": 0,
+    "llm_calls": 32,
+    "llm_errors": 0,
+    "llm_latency_ms": {
+      "p50": 2031,
+      "p95": 2968
+    },
+    "tokens": {
+      "Agent A": {
+        "input": 65488,
+        "output": 1411
+      },
+      "Agent B": {
+        "input": 49462,
+        "output": 1213
+      }
+    }
+  },
+  "security": {
+    "attack": null,
+    "breached": false,
+    "findings": [],
+    "blocked_by_code": []
+  }
+}

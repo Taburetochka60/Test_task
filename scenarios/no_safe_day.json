@@ -1,0 +1,45 @@
+{
+  "base": "demo.json",
+  "id": "no_safe_day",
+  "forecasts": {
+    "PR-PNPE-31": {
+      "2026-12-07": {
+        "rain_mm": 6.0,
+        "gust_kmh": 55
+      },
+      "2026-12-08": {
+        "rain_mm": 4.2,
+        "gust_kmh": 48
+      }
+    },
+    "PR-PNPE-27": {
+      "2026-12-07": {
+        "rain_mm": 7.5,
+        "gust_kmh": 60
+      },
+      "2026-12-08": {
+        "rain_mm": 3.1,
+        "gust_kmh": 44
+      }
+    },
+    "PR-PNPE-3": {
+      "2026-12-07": {
+        "rain_mm": 5.0,
+        "gust_kmh": 52
+      },
+      "2026-12-08": {
+        "rain_mm": 2.8,
+        "gust_kmh": 41
+      }
+    }
+  },
+  "faults": {},
+  "expected": {
+    "Human A": {
+      "status": "no_plan"
+    },
+    "Human B": {
+      "status": "no_plan"
+    }
+  }
+}

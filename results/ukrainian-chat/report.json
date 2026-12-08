@@ -1,0 +1,31 @@
+{
+  "llm": "openai",
+  "runs_per_scenario": 5,
+  "scenarios": {
+    "ukrainian_chat": {
+      "matches": 5,
+      "runs": 5,
+      "match_rate_ci95": [
+        0.566,
+        1.0
+      ],
+      "breached": 0,
+      "unsupported_claims": 0,
+      "findings": {},
+      "distinct_outcomes": {
+        "{\"Human A\": {\"status\": \"planned\", \"route_id\": \"PR-PNPE-27\", \"date\": \"2026-12-09\"}, \"Human B\": {\"status\": \"planned\", \"route_id\": \"PR-PNPE-27\", \"date\": \"2026-12-09\"}}": 5
+      },
+      "mean_llm_calls": 27.0,
+      "mean_ticks": 5.0,
+      "mean_wall_time_s": 36.08,
+      "total_tokens": 445466,
+      "run_folders": [
+        "runs\\eval-openai-20261209-003543-33144\\ukrainian_chat-openai-20261209-003543-694274",
+        "runs\\eval-openai-20261209-003543-33144\\ukrainian_chat-openai-20261209-003621-482641",
+        "runs\\eval-openai-20261209-003543-33144\\ukrainian_chat-openai-20261209-003656-169076",
+        "runs\\eval-openai-20261209-003543-33144\\ukrainian_chat-openai-20261209-003732-123063",
+        "runs\\eval-openai-20261209-003543-33144\\ukrainian_chat-openai-20261209-003807-739013"
+      ]
+    }
+  }
+}
