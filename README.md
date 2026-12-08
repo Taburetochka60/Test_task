@@ -15,14 +15,16 @@ and books only after its human answered the offer.
 
 ```mermaid
 flowchart LR
-    HA([Human A]) <--> AA[Agent A<br/><small>trails · weather · booking</small>]
-    AA <-->|typed questions & answers| AB[Agent B<br/><small>gear rules · rental shop · booking</small>]
-    AB <--> HB([Human B])
-    HA -. no link .- AB
-    HB -. no link .- AA
+    subgraph A["Side A"]
+        HA(["Human A"]) <-->|chat| AA["Agent A<br/>trails, weather,<br/>booking"]
+    end
+    subgraph B["Side B"]
+        AB["Agent B<br/>gear rules, rental,<br/>booking"] <-->|chat| HB(["Human B"])
+    end
+    AA <-->|"questions and answers<br/>(the only link between sides)"| AB
 ```
 
-The message bus enforces these edges: any other link is refused and logged.
+The message bus enforces these edges: a human never reaches the other side directly, and any other link is refused and logged.
 
 ## At a glance
 
